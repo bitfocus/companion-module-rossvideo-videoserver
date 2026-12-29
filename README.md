@@ -1,3 +1,16 @@
 # companion-module-rossvideo-videoserver
 
-See HELP.md and LICENSE
+Bitfocus Companion module. Controls Ross Video Mira, Tria and Kiva video servers.
+
+See [HELP.md](./companion/HELP.md), [CHANGELOG.md](./companion/CHANGELOG.md) and [LICENSE](./LICENSE).
+
+## Development
+
+Requires Node.js 26 and Yarn 4 (via corepack).
+
+```sh
+yarn install
+yarn format    # prettier
+yarn test
+yarn package   # build the module package
+```
